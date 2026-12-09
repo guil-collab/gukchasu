@@ -388,11 +388,14 @@ const IMGS = {
   p1: "press-01.jpg",
   p2: "press-02.jpg",
   p3: "press-03.jpg",
-  p4: "press-04.jpg"
+  p4: "press-04.jpg",
+  p5: "press-05.jpg",
+  p6: "press-06.jpg",
+  p7: "press-07.jpg"
 };
 document.getElementById('home-photo').src = 'hero.webp';
 document.getElementById('bio-photo').src = IMGS.p3;
-const pressOrder = ['p1','p2','p3','p4'];
+const pressOrder = ['p1','p2','p3','p4','p5','p6','p7'];
 const pg = document.getElementById('press-grid');
 pressOrder.forEach(k=>{
   const fig=document.createElement('div');fig.className='pfig';
